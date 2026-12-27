@@ -1,0 +1,12 @@
+[package]
+name = "sheaf-persistence"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Persistent cellular sheaf cohomology over exact rationals: Betti curves, restriction-map ranks, barcode intervals"
+repository = "https://github.com/SuperInstance/sheaf-persistence"
+readme = "README.md"
+keywords = ["sheaf", "persistence", "cohomology", "topology", "exact-arithmetic"]
+categories = ["mathematics", "science"]
+
+[dependencies]
